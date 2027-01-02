@@ -1,7 +1,7 @@
 {
-  "theme": "new_year",
+  "theme": "normal",
   "primaryColor": "#1E88E5",
-  "bannerText": "happy new year 2027",
+  "bannerText": "",
   "showNotification": false,
   "notifTitle": "",
   "notifBody": ""
